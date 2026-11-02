@@ -1,0 +1,132 @@
+ID,Name,Glottocode,Glottolog_Name,ISO639P3code,Macroarea,Latitude,Longitude,Family,Abbr,Group,Source,Is_Proto
+AKA,Akateko',west2635,,,,,,,,,,false
+AWA,Awakateko,agua1252,,,,,,,,,,false
+Chis,Chiapas,,,,,,,,,,,false
+CHJ,Chuj,chuj1250,,,,,,,,,,false
+CHL,Ch\'ol,chol1282,,,,,,,,,,false
+CHR,Ch\'orti7,chor1273,,,,,,,,,,false
+CHT,Ch\'olti7 [col],chol1283,,,,,,,,,,false
+ColYUK,colonial Yukateko?,yuca1254,,,,,,,,,,false
+EpM,Epigraphic Mayan,epig1241,,,,,,,,,,false
+EpMCh,Ch?,,,,,,,,,,,false
+EpMYu,Yu?,,,,,,,,,,,false
+GLL,Greater Lowland = Yukatekan + Greater Tzeltalan,,,,,,,,,,,false
+GLLHue,,,,,,,,,,,,false
+GLLpWa,,,,,,,,,,,,false
+GLLpWM,,,,,,,,,,,,false
+Hue,"Huehuetenango = GQ (some or all, usually not Kotoke) + GM (some or all)",,,,,,,,,,,false
+HuepEM,,,,,,,,,,,,false
+HuepWM,,,,,,,,,,,,false
+ITZ,Itzaj,itza1241,,,,,,,,,,false
+IXL,Ixil,ixil1251,,,,,,,,,,false
+IXLne,Nebaj,ixil1253,,,,,,,,,,false
+KAB,"Kabil (""Chicomuselteco"")",chic1271,,,,,,,,,,false
+KAQ,Kaqchikeel,kaqc1270,,,,,,,,,,false
+KAQc,Comalapa,kaqc1270,,,,,,,,,,false
+KAQcol,Colonial Kaqchikeel,kaqc1270,,,,,,,,,,false
+KAQi,San Andres Itzapa,kaqc1270,,,,,,,,,,false
+KAQp,Patzu*n,kaqc1270,,,,,,,,,,false
+KCH,K'iche7 /k'iche7 ch'aab'al/,kich1262,,,,,,,,,,false
+KCHa,Achi,kich1262,,,,,,,,,,false
+KCHc,Chichicastenango,kich1262,,,,,,,,,,false
+KCHk,Chicaj,kich1262,,,,,,,,,,false
+KCHn,Nahuala*,kich1262,,,,,,,,,,false
+KCHp,KCH?,kich1262,,,,,,,,,,false
+KCHq,Quiche*,kich1262,,,,,,,,,,false
+LAK,Lakantun,laca1243,,,,,,,,,,false
+LL,Lowland = Yukatekan + Cholan,,,,,,,,,,,false
+LLpGQ,,,,,,,,,,,,false
+LLpWa,,,,,,,,,,,,false
+LLpWM,,,,,,,,,,,,false
+LLWAS,,,,,,,,,,,,false
+MAM,Mam /qyool/,mamm1241,,,,,,,,,,false
+MAMc,Cajola*,mamm1241,,,,,,,,,,false
+MAMi,San Idlefonso Ixtahuaca*n,mamm1241,,,,,,,,,,false
+MAMn,Northern Mam,mamm1241,,,,,,,,,,false
+MAMo,Ostuncalco,mamm1241,,,,,,,,,,false
+MAMs,"ost = Southern Mam, esp. of Ostuncalco",mamm1241,,,,,,,,,,false
+MAMt,Tacana*,mamm1241,,,,,,,,,,false
+MCH,"Mocho* /mo:cho7/ (""Motozintleco"")",moto1243,,,,,,,,,,false
+MOP,Mopan,mopa1243,,,,,,,,,,false
+Nawa,Nawa,,,,,,,,,,,false
+pCh,proto-Ch\'olan,chol1287,,,,,,,,,,true
+pChT,proto-Chujean (proto-Chuj-Tojol 7ab'al),chuj1249,,,,,,,,,,true
+PCH,Poqomchii7,poqo1254,,,,,,,,,,false
+PCHcri,San Cristo*bal Verapaz,poqo1254,,,,,,,,,,false
+pCM,proto Central Mayan,,,,,,,,,,,true
+pEM,proto Eastern Mayan,,,,,,,,,,,true
+pEMpGQ,,,,,,,,,,,,false
+pEMpWa,,,,,,,,,,,,false
+pEMpYu,,,,,,,,,,,,false
+pGK,proto Greater K'iche'an,grea1276,,,,,,,,,,true
+pGKpGQ,,,,,,,,,,,,false
+pGKpKp,,,,,,,,,,,,false
+pGKpYu,,,,,,,,,,,,false
+pGM,proto Greater Mamean,grea1277,,,,,,,,,,true
+pGMpGQ,,,,,,,,,,,,false
+pGMpWM,,,,,,,,,,,,false
+pGQ,proto Greater Q'anjob'alan,kanj1261,,,,,,,,,,true
+pGQpKp,,,,,,,,,,,,false
+pGQpYu,,,,,,,,,,,,false
+pGTz,proto Greater Tzeltalan,chol1286,,,,,,,,,,true
+pGTzpWa,,,,,,,,,,,,false
+pIx,proto-Ixilan,ixil1250,,,,,,,,,,true
+pKAQ,,,,,,,,,,,,true
+pKo,proto-Kotoke /qato7k'/,,,,,,,,,,,true
+pKOT,,,,,,,,,,,,true
+pKp,proto-K'iche'an Proper,,,,,,,,,,,true
+pM,proto-Mayan,maya1287,,,,,,,,,,true
+pMCH,,,,,,,,,,,,true
+pMp,proto-Mamean Proper,mame1240,,,,,,,,,,true
+POP,Popti7,popt1235,,,,,,,,,,false
+pP,proto Poqom,poco1241,,,,,,,,,,true
+pPpQ,,,,,,,,,,,,false
+pPOQ,,,,,,,,,,,,true
+pPQ,proto Poqom-Q'eqchi',,,,,,,,,,,true
+pQEQ,,,,,,,,,,,,true
+PQM,Poqomam,poqo1253,,,,,,,,,,false
+PQMj,San Lui*s Jilotepeque,poqo1253,,,,,,,,,,false
+PQMp,Pali*n,poqo1253,,,,,,,,,,false
+pQp,proto-Q'anjob'al Proper,,,,,,,,,,,true
+pSAK,,,,,,,,,,,,false
+pTOJ,,,,,,,,,,,,false
+pTZE,,,,,,,,,,,,false
+pTzp,proto-Tzeltalan Proper,tzel1253,,,,,,,,,,true
+pTzppWa,,,,,,,,,,,,false
+pTZU,,,,,,,,,,,,false
+pUK,proto Uspanteko-K'iche'an,,,,,,,,,,,true
+pWa,proto-Wastekan,huas1241,,,,,,,,,,true
+pWapYu,,,,,,,,,,,,false
+pWAS,proto-Wasteko,,,,,,,,,,,true
+pWM,proto Western Mayan,,,,,,,,,,,true
+pWMpWa,,,,,,,,,,,,false
+pWMpWapYu,,,,,,,,,,,,false
+pWMpYu,,,,,,,,,,,,false
+pYu,proto-Yukatekan,yuca1252,,,,,,,,,,true
+QAN,Q'anjob'al,qanj1241,,,,,,,,,,false
+QEQ,Q'eqchi7,kekc1242,,,,,,,,,,false
+QEQcah,Cahabo*n /k\'ajb\'om/,kekc1242,,,,,,,,,,false
+QEQcha,(San Juan) Chamelco,kekc1242,,,,,,,,,,false
+QEQe,Eastern (Lanqui*n and Cahabo*n),kekc1242,,,,,,,,,,false
+QEQlan,Lanqui*n,kekc1242,,,,,,,,,,false
+QEQw,"Western (Coba*n, Chamelco)",kekc1242,,,,,,,,,,false
+SAK,Sakapulteko,saca1238,,,,,,,,,,false
+SIP,Sipakapense,sipa1247,,,,,,,,,,false
+TEK,Teko (Cuilquen*o),tekt1235,,,,,,,,,,false
+TOJ,Tojol 7ab'al,tojo1241,,,,,,,,,,false
+TUZ,Tuzanteco /mu:chu7/,tuza1238,,,,,,,,,,false
+TZE,Tzeltal /b'atz'il k'op/,tzel1254,,,,,,,,,,false
+TZEb,Bachajón,tzel1254,,,,,,,,,,false
+TZEn,TZE?,tzel1254,,,,,,,,,,false
+TZEs,TZE?,tzel1254,,,,,,,,,,false
+TZO,Tzotzil /b\'atz\'i k\'op/,tzot1259,,,,,,,,,,false
+TZOs,San Bartolo,tzot1259,,,,,,,,,,false
+TZOz,Zinacantan,tzot1259,,,,,,,,,,false
+TZU,Tz'utujiil,tzut1248,,,,,,,,,,false
+TZUp,TZUped?,tzut1248,,,,,,,,,,false
+USP,Uspanteko (Musre*),uspa1245,,,,,,,,,,false
+WAS,Wasteko /teenek/,huas1242,,,,,,,,,,false
+WASc,Central (Tantoyuca),huas1242,,,,,,,,,,false
+WASw,Western (Tancanhuitz),huas1242,,,,,,,,,,false
+YOK,Yokot\'an (Chontal of Tabasco),taba1266,,,,,,,,,,false
+YUK,Yukateko /maHya/,yuca1254,,,,,,,,,,false
