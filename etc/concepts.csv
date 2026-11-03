@@ -522,7 +522,7 @@ arrollarlo [ERH],,PEEL,,
 arrollar,,"ROLL, WRAP",,
 arroyo,,,3311,FLOWING BODY OF WATER
 "arroyo (""camino de agua"")",,"ROAD of WATER = streambed, ditch",,
-arroyo [ETR],,BRIDGE,3311,FLOWING BODY OF WATER,
+arroyo [ETR],,BRIDGE,3311,FLOWING BODY OF WATER
 arroyo; 'sale un poco de agua en algun ladero/cerro' [ETR],,BIG ROAD = `street',,
 [a]rrugado,,,,
 arrugado,,wrinkled,380,WRINKLED
