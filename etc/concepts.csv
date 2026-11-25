@@ -380,7 +380,7 @@ angosto,,,,
 "angosto, estrecho",,,1267,NARROW
 anguila,,HAWK,1013,FRESHWATER EEL
 anguila,,SNAKE FISH = `eel',1013,FRESHWATER EEL
-anguilla,,,1013,FRESHWATER EEL,
+anguilla,,,1013,FRESHWATER EEL
 anguilla [ETR] [ERH],,SNAKE FISH = `eel',1013,FRESHWATER EEL
 anillo,,RING,1374,RING
 a*nima,,,,
@@ -522,7 +522,7 @@ arrollarlo [ERH],,PEEL,,
 arrollar,,"ROLL, WRAP",,
 arroyo,,,3311,FLOWING BODY OF WATER
 "arroyo (""camino de agua"")",,"ROAD of WATER = streambed, ditch",,
-arroyo [ETR],,BRIDGE,3311,FLOWING BODY OF WATER,
+arroyo [ETR],,BRIDGE,3311,FLOWING BODY OF WATER
 arroyo; 'sale un poco de agua en algun ladero/cerro' [ETR],,BIG ROAD = `street',,
 [a]rrugado,,,,
 arrugado,,wrinkled,380,WRINKLED
